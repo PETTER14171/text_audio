@@ -1,0 +1,7 @@
+
+Gracias por contactarnos para recibir asistencia o reportar un problema con nuestro programa de recompensas. 
+Por favor, escuche las cuatro opciones antes de hacer su selección. Agradecemos su participación.
+Si su consulta es sobre recibir más encuestas, presione 1.
+Si tiene problemas al responder una encuesta o no puede acceder a ella, presione 2.
+Si recibe un mensaje de capacidad completa, presione 3.
+Si no ha recibido el pago por una encuesta completada, presione 4.
